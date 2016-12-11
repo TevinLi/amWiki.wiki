@@ -26,4 +26,4 @@
 - [新 文 库](/TevinLi/amWiki/wiki/新%20文%20库%20%20 "新 文 库")
 
 
-> Created by [amWiki](https://github.com/TevinLi/amWiki)
+> #### Created by [[amWiki](https://github.com/TevinLi/amWiki)]
