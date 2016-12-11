@@ -1,1 +1,1 @@
-底部
+This wiki Created by [amWiki](https://github.com/TevinLi/amWiki)
