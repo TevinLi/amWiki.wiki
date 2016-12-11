@@ -1,1 +1,1 @@
-This wiki Created by [amWiki](https://github.com/TevinLi/amWiki)
+This wiki is created by [amWiki](https://github.com/TevinLi/amWiki)
