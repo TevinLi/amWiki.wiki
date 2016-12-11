@@ -1,5 +1,5 @@
 
-## Wiki 导航
+## WIKI 导航
 
 ##### [首页](/TevinLi/amWiki/wiki "返回首页")
 
@@ -26,4 +26,5 @@
 - [新 文 库](/TevinLi/amWiki/wiki/新%20文%20库%20%20 "新 文 库")
 
 
-> #### Created by [[amWiki](https://github.com/TevinLi/amWiki)]
+## &#12288;
+** Created by [[amWiki](https://github.com/TevinLi/amWiki)] **
