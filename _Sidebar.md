@@ -16,14 +16,10 @@
 - [使用测试模块测试接口](/TevinLi/amWiki/wiki/使用测试模块测试接口 "使用测试模块测试接口")
 - [amWiki转接到任意域名进行接口测试](/TevinLi/amWiki/wiki/amWiki转接到任意域名进行接口测试 "amWiki转接到任意域名进行接口测试")
 
-##### 我的文库
-- [新 文 库](/TevinLi/amWiki/wiki/新%20文%20库 "新 文 库")
-- [新 文 库](/TevinLi/amWiki/wiki/新%20文%20库%20 "新 文 库")
-- [新 文 库](/TevinLi/amWiki/wiki/新%20文%20库%20%20 "新 文 库")
-
 ##### 文档示范
 - [通用API接口文档示例](/TevinLi/amWiki/wiki/通用API接口文档示例 "通用API接口文档示例")
 - [超长文档页内目录示例](/TevinLi/amWiki/wiki/超长文档页内目录示例 "超长文档页内目录示例")
+
 
 ﹊﹊﹊﹊﹊﹊﹊﹊﹊﹊  
 **This wiki is created by [[amWiki](https://github.com/TevinLi/amWiki)]**
