@@ -106,10 +106,10 @@ _斜体_
 ### <font color=#C71585>【图片】</font>
 图片的语法和链接很像
 
-    ![alt文本](amWiki/images/logo.png "Title")
+    ![alt文本](https://amwiki.xf09.net/docs/assets/logo.png "Title")
 
 渲染效果：  
-![alt文本](amWiki/images/logo.png "Title")
+![alt文本](https://amwiki.xf09.net/docs/assets/logo.png "Title")
 
 ### <font color=#C71585>【代码】</font>
 使用反引号 \` 来标记代码区段
