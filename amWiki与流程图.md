@@ -10,12 +10,12 @@ amWiki 使用 [flowchart.js](https://github.com/adrai/flowchart.js) 进行流程
 代码：
 
     ```flow
-    st=>start: Start :>https://amwiki.xf09.net[blank]
-    e=>end: End :>https://amwiki.xf09.net[blank]
+    st=>start: Start :>http://amwiki.xf09.net[blank]
+    e=>end: End :>http://amwiki.xf09.net[blank]
     op1=>operation: My Operation
     op2=>operation: Stuff
     sub1=>subroutine: My Subroutine
-    cond=>condition: Yes or No? :>https://amwiki.xf09.net[blank]
+    cond=>condition: Yes or No? :>http://amwiki.xf09.net[blank]
     c2=>condition: Good idea
     io=>inputoutput: catch something...
 
@@ -28,12 +28,12 @@ amWiki 使用 [flowchart.js](https://github.com/adrai/flowchart.js) 进行流程
 效果：
 
 ```flow
-st=>start: Start :>https://amwiki.xf09.net[blank]
-e=>end: End :>https://amwiki.xf09.net[blank]
+st=>start: Start :>http://amwiki.xf09.net[blank]
+e=>end: End :>http://amwiki.xf09.net[blank]
 op1=>operation: My Operation
 op2=>operation: Stuff
 sub1=>subroutine: My Subroutine
-cond=>condition: Yes or No? :>https://amwiki.xf09.net[blank]
+cond=>condition: Yes or No? :>http://amwiki.xf09.net[blank]
 c2=>condition: Good idea
 io=>inputoutput: catch something...
 
