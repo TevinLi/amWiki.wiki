@@ -5,7 +5,7 @@
 ## 有域名服务器操作权限的转接
 如果我们有域名服务器操作权限，那要把其他域名下的文档转接到当前域名下，其实很简单，就是一个 **反向代理** 的过程  
 
-以 nginx 为例，将地址 https://amwiki.xf09.net/docs/ 下所有文档转接到任意域名(_无需https_) /wiki 路径下
+以 nginx 为例，将地址 http://amwiki.xf09.net/docs/ 下所有文档转接到任意域名(_无需https_) /wiki 路径下
 ```nginx
 server {
     listen       81;
